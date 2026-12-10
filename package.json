@@ -1,0 +1,33 @@
+{
+  "name": "@playoptix/recursor-mcp",
+  "version": "1.0.0",
+  "description": "MCP server (stdio and Streamable HTTP) for automating Recursor live video feedback and audio synthesizer workflows.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "recursor-mcp": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "start:http": "node src/index.mjs --http"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "recursor",
+    "playoptix",
+    "vj",
+    "live-visuals",
+    "automation"
+  ],
+  "author": "PlayOptix",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/m1llipede/recursor-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.24.0"
+  }
+}
